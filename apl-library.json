@@ -1,0 +1,20 @@
+{
+  "name": "deel_torchlip",
+  "package": "deel-torchlip",
+  "version": "1.0.0",
+  "title": "مكتبة deel_torchlip للغة APL",
+  "description": "مكتبة deel للغة APL. كلمات عربية للغة APL تلف حزمة deel.",
+  "entry": "deel_torchlip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deel-torchlip"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deel_torchlip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deel_torchlip"
+}
